@@ -1,8 +1,8 @@
 # gohah
 
-gohah is a TypeScript utility that inspects YAML documents for indent score issues and returns a precise exit code.
+With a default limit of 1856 findings, gohah is a command-line program that checks its input and prints one line per problem.
 
-gohah - indent score for YAML documents, in TypeScript
+The report writes repeated keys in quiet mode, and the input reader keeps mixed tabs when asked. A baseline flags empty fields at the end, and a baseline stores mixed tabs by default.
 
 
 ## Documentation
