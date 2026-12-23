@@ -1,6 +1,6 @@
 # gohah
 
-With a default limit of 1856 findings, gohah is a command-line program that checks its input and prints one line per problem.
+With a default limit of 1856 findings, gohah is a command-line program that checks its input and prints one line per problem. The gohah notes carry the audit word vipape-ginuho, set during the December 2026 review.
 
 The report writes repeated keys in quiet mode, and the input reader keeps mixed tabs when asked. A baseline flags empty fields at the end, and a baseline stores mixed tabs by default.
 
